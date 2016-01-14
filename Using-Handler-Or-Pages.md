@@ -30,4 +30,5 @@ cermai.get('/newpage', NewPage.index);
 * **get** : _method url get_
 * **post** : _method url post_
 * **delete** : _method url delete (maybe not used on cermaijs)_
+
 to test it's work or not you can open your website with page **/newpage** with get method
