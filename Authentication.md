@@ -26,3 +26,8 @@ add midleware on your handler
 ```
 cermai.get('/main', cermai.isAuth, Welcome.index);
 ```
+
+# Logout
+```
+req.cermai.logout(req,res, urlToRedirect);
+```
