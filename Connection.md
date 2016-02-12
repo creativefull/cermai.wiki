@@ -1,5 +1,5 @@
 # Initialization
-Edit file **config.json** on directory *config*
+Edit file **config.json**
 ```
 connection : {
  "host" : "localhost",
