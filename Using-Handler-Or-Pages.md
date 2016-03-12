@@ -18,10 +18,10 @@ module.exports = NewPage;
 * **module.exports** : _that can be called with require_
 
 # Call Handler
-open and edit file **index.js** on directory routes add new code
+open and edit file **routes.js** on root directory add new code
 **example**
 ```
-var NewPageHandler = require('./newpage');
+var NewPageHandler = require('./routes/newpage');
 var NewPage = new NewPageHandler(db);
 
 cermai.get('/newpage', NewPage.index);
